@@ -33,9 +33,9 @@ This research suggests that alignment failures may not be merely implementation 
 
 ### Integration with Advanced Theoretical Frameworks
 
-**Connection to OLS-Attention Equivalence**: The architectural limitations identified here provide crucial context for understanding why novel approaches like bidirectional attention mechanisms (examined in [Section 5.3](dev_playground/research-notes/architectural-explorations/README.md)) represent potential solutions. The **ordinary least squares equivalence framework** offers mathematical tools for addressing the opacity and superposition constraints documented in this analysis.
+**Connection to OLS-Attention Equivalence**: The architectural limitations identified here provide crucial context for understanding why novel approaches like bidirectional attention mechanisms (examined in [Section 5.3](../architectural-explorations/README.md)) represent potential solutions. The **ordinary least squares equivalence framework** offers mathematical tools for addressing the opacity and superposition constraints documented in this analysis.
 
-**Relationship to Field-Theoretic Computing**: The three fundamental limitations point toward the necessity of continuous computational frameworks examined in [Section 5.5](dev_playground/research-notes/field-theoretic-computing/README.md), where **field-theoretic approaches** provide natural solutions to discrete computation constraints.
+**Relationship to Field-Theoretic Computing**: The three fundamental limitations point toward the necessity of continuous computational frameworks examined in [Section 5.5](../field-theoretic-computing/README.md), where **field-theoretic approaches** provide natural solutions to discrete computation constraints.
 
 ---
 
